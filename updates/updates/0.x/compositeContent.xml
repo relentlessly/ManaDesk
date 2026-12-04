@@ -9,7 +9,7 @@
     <property name="p2.timestamp" value="1615539125093"/>
     <property name="p2.atomic.composite.loading" value="false"/>
   </properties>
-  <children size="10">
+  <children size="11">
     <child location="../../releases/0.0.5.v20251226-1002"/>
     <child location="../../releases/0.0.9.v20260105-0939"/>
     <child location="../../releases/0.9.1v20260111-2205"/>
@@ -20,5 +20,6 @@
     <child location="../../releases/0.9.7v20260611-2229"/>
     <child location="../../releases/0.9.8v20261027-1818"/>
     <child location="../../releases/0.9.9v20261129-1011"/>
+    <child location="../../releases/0.0.1v20261204-0120"/>
   </children>
 </repository>
